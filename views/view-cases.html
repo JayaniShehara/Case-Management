@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registered Cases</title>
+    <script defer src="/js/utils.js"></script>
+    <script defer src="/js/view-cases.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="/css/view-cases.css" />
+</head>
+<body>
+    <header class="top-bar">
+        <div class="left-links">
+            <a href="/dashboard" class="btn">🏠 Dashboard</a>
+        </div>
+        <div class="right-links">
+            <a href="/api/cases/export/pdf" class="btn export"><i class="fas fa-file-pdf"></i> Export to PDF</a>
+            <button onclick="logout()" class="btn logout"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">📂 Registered Cases</h2>
+        <div id="caseList" class="case-list"></div>
+        <p id="message" class="message"></p>
+    </main>
+</body>
+</html>

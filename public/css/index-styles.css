@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* Overlay for visual polish */
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(14, 21, 39, 0.55);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Glassmorphic Card */
+.hero-container .glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 50px 30px;
+    max-width: 550px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+    .hero-container .glass-card:hover {
+        transform: translateY(-4px);
+    }
+
+/* Typography */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Button Styles */
+.cta-button {
+    display: inline-block;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+    .cta-button:hover {
+        background: linear-gradient(135deg, #ff4b2b, #ff416c);
+        box-shadow: 0 4px 20px rgba(255, 75, 43, 0.6);
+        transform: scale(1.05);
+    }
+
+/* Credits */
+.credits {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: #c0c0c0;
+}

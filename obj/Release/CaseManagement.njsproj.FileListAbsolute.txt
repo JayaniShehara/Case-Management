@@ -1,0 +1,9 @@
+C:\Users\akila\source\repos\CaseManagement\obj\Release\CaseManagement.njsproj.AssemblyReference.cache
+C:\Users\akila\source\repos\CaseManagement\obj\Release\CaseManagement.njsproj.CoreCompileInputs.cache
+C:\Users\akila\source\repos\CaseManagement\bin\Microsoft.NodejsTools.WebRole.dll
+C:\Users\hashm\Downloads\CaseManagement\CaseManagement\obj\Release\CaseManagement.njsproj.AssemblyReference.cache
+C:\Users\hashm\Downloads\CaseManagement\CaseManagement\obj\Release\CaseManagement.njsproj.CoreCompileInputs.cache
+C:\Users\hashm\Downloads\CaseManagement\CaseManagement\bin\Microsoft.NodejsTools.WebRole.dll
+E:\DBS\2ND SEM\Web\CMS\cfms new\CaseManagement\CaseManagement\obj\Release\CaseManagement.njsproj.AssemblyReference.cache
+E:\DBS\2ND SEM\Web\CMS\cfms new\CaseManagement\CaseManagement\obj\Release\CaseManagement.njsproj.CoreCompileInputs.cache
+E:\DBS\2ND SEM\Web\CMS\cfms new\CaseManagement\CaseManagement\bin\Microsoft.NodejsTools.WebRole.dll

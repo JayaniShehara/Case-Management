@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Update Case Stage</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- JS -->
+    <script defer src="/js/utils.js"></script>
+    <script defer src="/js/update-stage.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/update-stage.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <header class="top-nav">
+            <a href="/dashboard" class="btn btn-secondary">← Back to Dashboard</a>
+            <button class="btn btn-danger" onclick="logout()">Logout</button>
+        </header>
+
+        <main>
+            <h1 class="title">⚖️ Judge Panel – Update Case Stage</h1>
+            <p class="subtitle">Select a case and update its current stage in the judicial process.</p>
+
+            <div id="caseList" class="case-list"></div>
+
+            <p id="message" class="status-message"></p>
+        </main>
+    </div>
+</body>
+</html>

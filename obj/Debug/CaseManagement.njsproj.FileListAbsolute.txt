@@ -1,0 +1,3 @@
+C:\Users\akila\source\repos\CaseManagement\obj\Debug\CaseManagement.njsproj.AssemblyReference.cache
+C:\Users\akila\source\repos\CaseManagement\obj\Debug\CaseManagement.njsproj.CoreCompileInputs.cache
+C:\Users\akila\source\repos\CaseManagement\bin\Microsoft.NodejsTools.WebRole.dll

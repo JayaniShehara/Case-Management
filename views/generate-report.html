@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generate Case Reports</title>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.22/jspdf.plugin.autotable.min.js"></script>
+
+    <!-- Scripts -->
+    <script defer src="/js/utils.js"></script>
+    <script defer src="/js/generate-report.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/generate-report.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <header class="top-nav">
+            <a href="/dashboard" class="btn btn-secondary">← Back to Dashboard</a>
+            <button class="btn btn-danger" onclick="logout()">Logout</button>
+        </header>
+
+        <main>
+            <h1 class="title">📄 Generate Case Reports</h1>
+
+            <form id="reportForm" class="report-form">
+                <label for="stage">Filter by Stage</label>
+                <select id="stage" name="stage">
+                    <option value="">All Stages</option>
+                    <option value="filing">Filing</option>
+                    <option value="attendance">Attendance</option>
+                    <option value="evidence">Evidence</option>
+                    <option value="arguments">Arguments</option>
+                    <option value="final_decision">Final Decision</option>
+                </select>
+                <button type="submit" class="btn btn-primary">🔍 Generate Report</button>
+            </form>
+
+            <section id="reportResult" class="report-result">
+                <div class="report-header">
+                    <h2>📊 Report Summary</h2>
+                    <button class="btn btn-pdf" onclick="generateReport()">📥 Download PDF</button>
+                </div>
+
+                <table class="styled-table" id="reportTable">
+                    <thead>
+                        <tr>
+                            <th>Stage</th>
+                            <th>Count</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

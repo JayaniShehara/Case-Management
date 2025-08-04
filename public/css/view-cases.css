@@ -1,0 +1,102 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Header */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2f3542;
+    padding: 1rem 2rem;
+    color: white;
+}
+
+.btn {
+    background-color: #57606f;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-left: 10px;
+    transition: background 0.3s;
+    font-size: 14px;
+}
+
+    .btn:hover {
+        background-color: #747d8c;
+    }
+
+.export {
+    background-color: #e74c3c;
+}
+
+    .export:hover {
+        background-color: #c0392b;
+    }
+
+.logout {
+    background-color: #ff6b6b;
+}
+
+    .logout:hover {
+        background-color: #ff4757;
+    }
+
+/* Main */
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2f3542;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+}
+
+/* Case Card */
+.case-card {
+    background-color: #f1f2f6;
+    border: 1px solid #ced6e0;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    transition: box-shadow 0.3s;
+}
+
+    .case-card:hover {
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .case-card h4 {
+        color: #2f3542;
+        margin-bottom: 8px;
+    }
+
+    .case-card p {
+        margin: 4px 0;
+    }
+
+.message {
+    color: #e74c3c;
+    margin-top: 1rem;
+    font-weight: 500;
+}

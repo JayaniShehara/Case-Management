@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assign Proceeding Date</title>
+    <script defer src="/js/utils.js"></script>
+    <script defer src="/js/assign-date.js"></script>
+    <link rel="stylesheet" href="/css/assign-date.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="page-header">
+        <div class="header-left">
+            <a href="/dashboard" class="button-link">← Dashboard</a>
+        </div>
+        <div class="header-right">
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </header>
+
+    <main class="content-container">
+        <div class="card">
+            <h2>📅 Assign Proceeding Dates</h2>
+            <p class="subtext">Select a case and assign a new date for its next legal proceeding.</p>
+            <div id="message" class="message-box"></div>
+            <div id="caseList" class="case-list">
+                <!-- Dynamic case list will be rendered here -->
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Dashboard - Case Management System</title>
+    <script defer src="/js/utils.js"></script>
+    <script defer src="/js/dashboard.js"></script>
+    <link rel="stylesheet" href="/css/dashboard.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="dashboard-header">
+        <h1>⚖️ Case Management Dashboard</h1>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="quick-nav">
+            <a class="quick-button" href="/search-cases">🔍 Search Cases</a>
+        </section>
+
+        <!-- Admin Section -->
+        <section id="adminSection" class="role-section hidden">
+            <h2>Admin Panel</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <p>Manage users and roles</p>
+                    <a href="/register-user" class="button-link">Register User</a>
+                </div>
+                <div class="card">
+                    <p>View case details</p>
+                    <a href="/view-cases" class="button-link">View Registered Cases</a>
+                </div>
+                <div class="card">
+                    <p>Generate reports</p>
+                    <a href="/generate-report" class="button-link">Generate Reports</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clerk Section -->
+        <section id="clerkSection" class="role-section hidden">
+            <h2>Clerk Panel</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <p>Register and manage cases</p>
+                    <a href="/register-case" class="button-link">Case Management</a>
+                </div>
+                <div class="card">
+                    <p>Generate reports</p>
+                    <a href="/generate-report" class="button-link">Generate Reports</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registrar Section -->
+        <section id="registrarSection" class="role-section hidden">
+            <h2>Registrar Panel</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <p>Assign dates and manage cases</p>
+                    <a href="/assign-date" class="button-link">Case Management</a>
+                </div>
+                <div class="card">
+                    <p>Generate reports</p>
+                    <a href="/generate-report" class="button-link">Generate Reports</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Judge Section -->
+        <section id="judgeSection" class="role-section hidden">
+            <h2>Judge Panel</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <p>Update stages and manage cases</p>
+                    <a href="/update-stage" class="button-link">Case Management</a>
+                </div>
+                <div class="card">
+                    <p>Generate reports</p>
+                    <a href="/generate-report" class="button-link">Generate Reports</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
